@@ -5,6 +5,7 @@ This is a work in progres (and in dire need of some restructuring)...
 ## Google Field Trip
 The API provides an RSS feed that can be used to populate [Google Field Trip](https://www.fieldtripper.com/), a Google application for discovering nearby places and events.
 The package ``eu.europeana.api2.v2.model.xml.rss.fieldtrip`` provides this functionality
+
 Example RSS feed: (TBD)
 
 
