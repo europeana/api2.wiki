@@ -10,5 +10,6 @@
 * [[Deploy]]
 
 * [[User Manual]]
+  * [[Google Field Trip|User Manual#GWT]]
   * [[Database tables|User Manual#wiki-Database-tables]]
   * [[Command line|User Manual#wiki-Command-Line]]
