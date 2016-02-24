@@ -3,18 +3,16 @@
 The following software is required to successfully set up the API application:
 
 ### Runtime
-* Java version "1.7.0_55", OpenJDK Runtime Environment (IcedTea 2.4.7)
+* Java version "1.8.0_66-internal", OpenJDK Runtime Environment (build 1.8.0_66-internal-b17)
 
 or
-* Java version "1.7.0_67", Oracle Java(TM) SE Runtime Environment (build 1.7.0_67-b01)     
+* Java version "1.8.0_72", Oracle Java(TM) SE Runtime Environment (build 1.8.0_72-b15)
 
 ### Tools
-* Maven (v2.2.1)
-* Git (v1.9.1)
+* Maven (v3.3.3)
+* Git (v2.5.0)
 
 ### Web
-* Tomcat 6
+* Tomcat 8
 
-The above dependencies can be installed automatically in Ubuntu 14.04 by running the following command:
-
-``sudo apt-get install git maven2``
+The above dependencies are all available in a stock Ubuntu 15.10 installation
